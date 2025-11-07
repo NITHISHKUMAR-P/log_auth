@@ -2,6 +2,7 @@
 ## Database Details
 ### User Table:
 <img width="1546" height="156" alt="image" src="https://github.com/user-attachments/assets/864294bc-fc27-4b55-8322-a1c7d3d6bbc5" />
+#### Schema
 ```sql 
 CREATE TABLE users (
   id BIGINT AUTO_INCREMENT PRIMARY KEY,
